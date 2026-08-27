@@ -11,7 +11,7 @@ export default function Navbar() {
     <nav className={styles.navbar}>
       <div className={styles.container}>
         <Link href={session ? "/dashboard" : "/"} className={styles.logo}>
-          📖 Reading Tracker
+          Reading Tracker
         </Link>
 
         <div className={styles.navLinks}>
